@@ -1,6 +1,10 @@
 {
   "name": "finally-achievement-plugin",
   "version": "1.7.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otisabiburada/finally-decky-achievements.git"
+  },
   "description": "Decky Loader plugin: SteamOS achievement popups with an achievement browser and tracker",
   "type": "module",
   "scripts": {
